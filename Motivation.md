@@ -6,7 +6,7 @@ We think this is a shame. A programmer shouldn't have to learn about the interna
 
 Another problem we've encountered was platform dependency. Despite being conceived as a platform independent language, we encountered various implementations of NEAT, that managed to break this. Examples included code with for loops looking like this:
 
-```for( i = 0; i < 10; i++ ){  
-    ...
-}```
+    for( i = 0; i < 10; i++ ){  
+        ...
+    }
 Notice the i not having been declared? Some compilers permit this. Another more subtle one was the abstract keyword from Microsoft Visual Studio. It's actually not part of the language. The official way is to write an (admittedly more arbitrary) = 0 at the end of a function.
