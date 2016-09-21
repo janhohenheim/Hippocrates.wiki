@@ -9,4 +9,4 @@ Another problem we've encountered was platform dependency. Despite being conceiv
     for( i = 0; i < 10; i++ ){  
         ...
     }
-Notice the i not having been declared? Some compilers permit this. Another more subtle one was the abstract keyword from Microsoft Visual Studio. It's actually not part of the language. The official way is to write an (admittedly more arbitrary) = 0 at the end of a function.
+Notice the i not having been declared? Some compilers permit this. Another more subtle one was the `abstract `keyword from Microsoft Visual Studio. It's actually not part of the language. The official way is to write an (admittedly more arbitrary) `= 0` at the end of a function.
