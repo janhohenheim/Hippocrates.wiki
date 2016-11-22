@@ -38,6 +38,7 @@ enum class YourClassifications {
 ```
 All the possible classifications have to be located in an `enum class` and can be called however you want.   
 Requirements of the `enum class`:  
+
 1. The underlying type is convertible to `std::size_t`
 2. You can not alter its members' underlying number
 3. The last element has to be called exactly `ClassificationCount` 
