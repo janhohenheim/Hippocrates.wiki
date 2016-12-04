@@ -26,7 +26,7 @@ ProvideNetworkWithInputs() -> Type::neuron_values_t
 Update(Type::neuron_values_t& networkOutputs) -> void
 ```
 ```cpp
-// Return false if you need more iterations (E.g. should the Update method get called once more)
+// Return false if you need more iterations in this generation (I.e. should the Update method get called once more)
 HasFinishedTask() -> bool
 ```
 ```cpp
